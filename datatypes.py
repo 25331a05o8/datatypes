@@ -1,12 +1,13 @@
 # datatypes
-a = 10
-b = 10.5
-c = "Python"
-d = True
-e = 2 + 3j
-
-print(a, type(a))
-print(b, type(b))
-print(c, type(c))
-print(d, type(d))
-print(e, type(e))
+a=10
+b='A'
+c=5.4
+d="datatype"
+print("integer:",a)
+print("character:",b)
+print("float:",c)
+print("string:",d)
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
